@@ -1,0 +1,12 @@
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\bin\Debug\netstandard2.1\Models\resume_ner_bert_v2.onnx
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\bin\Debug\netstandard2.1\Models\vocab.txt
+G:\Extraction\DocumentExtractor\DocumentExtractor.Core\bin\Debug\netstandard2.1\DocumentExtractor.Core.deps.json
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\bin\Debug\netstandard2.1\DocumentExtractor.Core.dll
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\bin\Debug\netstandard2.1\DocumentExtractor.Core.pdb
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.csproj.AssemblyReference.cache
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.GeneratedMSBuildEditorConfig.editorconfig
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.AssemblyInfoInputs.cache
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.AssemblyInfo.cs
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.csproj.CoreCompileInputs.cache
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.dll
+g:\Extraction\DocumentExtractor\DocumentExtractor.Core\obj\Debug\netstandard2.1\DocumentExtractor.Core.pdb
